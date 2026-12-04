@@ -1,8 +1,17 @@
 {
-  "lastUpdate": "2026-12-03T15:30:52.407Z",
+  "lastUpdate": "2026-12-04T21:21:49.569Z",
   "stocks": {
+    "1519": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "1802": {
+      "firstMatchDate": "2026-12-04"
+    },
     "2313": {
       "firstMatchDate": "2026-12-03"
+    },
+    "2316": {
+      "firstMatchDate": "2026-12-04"
     },
     "2345": {
       "firstMatchDate": "2026-12-03"
@@ -16,17 +25,35 @@
     "2413": {
       "firstMatchDate": "2026-12-03"
     },
+    "2464": {
+      "firstMatchDate": "2026-12-04"
+    },
     "2468": {
       "firstMatchDate": "2026-12-03"
     },
     "2471": {
       "firstMatchDate": "2026-12-03"
     },
+    "3017": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "3029": {
+      "firstMatchDate": "2026-12-04"
+    },
     "3044": {
       "firstMatchDate": "2026-12-03"
     },
+    "3105": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "3441": {
+      "firstMatchDate": "2026-12-04"
+    },
     "3491": {
       "firstMatchDate": "2026-12-03"
+    },
+    "3661": {
+      "firstMatchDate": "2026-12-04"
     },
     "3665": {
       "firstMatchDate": "2026-12-03"
@@ -34,17 +61,35 @@
     "3715": {
       "firstMatchDate": "2026-12-03"
     },
+    "4576": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "4916": {
+      "firstMatchDate": "2026-12-04"
+    },
     "6190": {
       "firstMatchDate": "2026-12-03"
     },
     "6271": {
       "firstMatchDate": "2026-12-03"
     },
+    "6285": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "6925": {
+      "firstMatchDate": "2026-12-04"
+    },
     "7717": {
       "firstMatchDate": "2026-12-03"
     },
     "7765": {
       "firstMatchDate": "2026-11-20"
+    },
+    "8099": {
+      "firstMatchDate": "2026-12-04"
+    },
+    "8299": {
+      "firstMatchDate": "2026-12-04"
     }
   }
 }
