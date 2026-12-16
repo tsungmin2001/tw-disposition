@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-14T04:11:25.508Z",
+  "lastUpdate": "2026-12-16T21:36:23.260Z",
   "stocks": {
     "1519": {
       "firstMatchDate": "2026-12-04"
@@ -93,6 +93,9 @@
     },
     "6285": {
       "firstMatchDate": "2026-12-04"
+    },
+    "6416": {
+      "firstMatchDate": "2026-12-16"
     },
     "6526": {
       "firstMatchDate": "2026-12-09"
