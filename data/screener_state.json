@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20T17:40:08.347Z",
+  "lastUpdate": "2026-12-21T21:29:03.750Z",
   "stocks": {
     "1519": {
       "firstMatchDate": "2026-12-04"
@@ -10,23 +10,14 @@
     "1802": {
       "firstMatchDate": "2026-12-04"
     },
-    "2313": {
-      "firstMatchDate": "2026-12-03"
+    "2049": {
+      "firstMatchDate": "2026-12-21"
     },
     "2316": {
       "firstMatchDate": "2026-12-04"
     },
-    "2345": {
-      "firstMatchDate": "2026-12-03"
-    },
-    "2355": {
-      "firstMatchDate": "2026-12-03"
-    },
     "2359": {
       "firstMatchDate": "2026-12-18"
-    },
-    "2367": {
-      "firstMatchDate": "2026-12-03"
     },
     "2374": {
       "firstMatchDate": "2026-12-18"
@@ -34,17 +25,11 @@
     "2395": {
       "firstMatchDate": "2026-12-09"
     },
-    "2413": {
-      "firstMatchDate": "2026-12-03"
+    "2451": {
+      "firstMatchDate": "2026-12-21"
     },
     "2464": {
       "firstMatchDate": "2026-12-04"
-    },
-    "2468": {
-      "firstMatchDate": "2026-12-03"
-    },
-    "2471": {
-      "firstMatchDate": "2026-12-03"
     },
     "3017": {
       "firstMatchDate": "2026-12-04"
@@ -52,20 +37,17 @@
     "3029": {
       "firstMatchDate": "2026-12-04"
     },
-    "3044": {
-      "firstMatchDate": "2026-12-03"
-    },
     "3105": {
       "firstMatchDate": "2026-12-04"
     },
     "3147": {
       "firstMatchDate": "2026-12-18"
     },
+    "3260": {
+      "firstMatchDate": "2026-12-21"
+    },
     "3441": {
       "firstMatchDate": "2026-12-04"
-    },
-    "3491": {
-      "firstMatchDate": "2026-12-03"
     },
     "3529": {
       "firstMatchDate": "2026-12-08"
@@ -73,14 +55,11 @@
     "3661": {
       "firstMatchDate": "2026-12-04"
     },
-    "3665": {
-      "firstMatchDate": "2026-12-03"
-    },
     "3701": {
       "firstMatchDate": "2026-12-09"
     },
-    "3715": {
-      "firstMatchDate": "2026-12-03"
+    "3704": {
+      "firstMatchDate": "2026-12-21"
     },
     "4576": {
       "firstMatchDate": "2026-12-04"
@@ -94,14 +73,8 @@
     "6140": {
       "firstMatchDate": "2026-12-11"
     },
-    "6190": {
-      "firstMatchDate": "2026-12-03"
-    },
     "6245": {
       "firstMatchDate": "2026-12-08"
-    },
-    "6271": {
-      "firstMatchDate": "2026-12-03"
     },
     "6285": {
       "firstMatchDate": "2026-12-04"
@@ -124,14 +97,14 @@
     "6925": {
       "firstMatchDate": "2026-12-04"
     },
-    "7717": {
-      "firstMatchDate": "2026-12-03"
-    },
     "7750": {
       "firstMatchDate": "2026-12-18"
     },
     "7765": {
       "firstMatchDate": "2026-12-09"
+    },
+    "8033": {
+      "firstMatchDate": "2026-12-21"
     },
     "8099": {
       "firstMatchDate": "2026-12-04"
